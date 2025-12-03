@@ -1,0 +1,7 @@
+{
+  "name": "Imagine",
+  "description": "A powerful image generation and editing tool powered by Gemini 2.5 Flash Image. Generate new visuals or edit existing photos with simple text prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
